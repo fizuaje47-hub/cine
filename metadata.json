@@ -1,0 +1,5 @@
+{
+  "name": "Cinematch AI",
+  "description": "An AI-powered web application that identifies movies or TV shows from short video clips. Upload a 5-15 second clip, and the AI will analyze its frames to find the matching title, year, and synopsis.",
+  "requestFramePermissions": []
+}
